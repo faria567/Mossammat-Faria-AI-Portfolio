@@ -71,18 +71,18 @@ header nav a:last-child{border-bottom:0}
 .hero h1.role{display:block;width:fit-content;font-family:"DM Sans",sans-serif;letter-spacing:0;line-height:1.4;background:var(--panel);border:1px solid var(--gold);border-radius:99px;padding:6px 14px;font-size:14px;font-weight:700;margin-bottom:16px}
 .btn{display:inline-block;padding:13px 24px;border-radius:99px;font-weight:700;text-decoration:none;border:1px solid var(--line);margin:0 8px 8px 0}
 .btn.main{background:var(--gold);border-color:var(--gold);color:var(--ink);animation:pulse 2.4s infinite}
-.face{background:#fff;border-radius:999px 999px 24px 24px;overflow:hidden;border:3px solid var(--gold);aspect-ratio:3/4;max-width:360px;width:100%;justify-self:center}
-.face img{width:100%;height:100%;object-fit:cover;object-position:68% 0}
+.face{background:#fff;border-radius:50%;overflow:hidden;border:4px solid var(--gold);aspect-ratio:1;isolation:isolate}
+.face img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transform-origin:75% 0}
 .hero>div:first-child>*{animation:rise .7s both}.hero h1,.hero .tagline{animation-delay:.1s!important}.hero p{animation-delay:.25s!important}
-.stage{position:relative;justify-self:center;width:100%;max-width:360px;animation:rise .9s .2s both}
-.stage:before{content:"";position:absolute;inset:6% -8% -4%;background:var(--soft);border-radius:46% 54% 58% 42%/48% 44% 56% 52%;animation:blob 9s ease-in-out infinite}
+.stage{position:relative;justify-self:center;width:100%;max-width:420px;aspect-ratio:1;padding:22px;animation:rise .9s .2s both}
+.stage:before{content:"";position:absolute;inset:0;background:var(--soft);border-radius:50%}
 @keyframes blob{50%{border-radius:58% 42% 40% 60%/52% 60% 40% 48%;transform:rotate(8deg)}}
 .stage .face{position:relative}
 .tag{position:absolute;background:#fff;border-radius:99px;padding:8px 14px;font-weight:700;font-size:13px;box-shadow:0 8px 22px rgba(0,0,0,.14);animation:float 4s ease-in-out infinite}
-.t1{left:-8px;top:24%}.t2{right:-8px;top:52%;animation-delay:-1.3s}.t3{left:4px;bottom:8%;animation-delay:-2.6s}
+.t1{left:-8px;top:20%}.t2{right:-8px;top:56%;animation-delay:-1.3s}.t3{left:0;bottom:10%;animation-delay:-2.6s}
 .ticker{overflow:hidden;background:var(--gold);font:800 22px "Bricolage Grotesque",sans-serif;padding:14px 0;white-space:nowrap}
 .ticker div{display:flex;width:max-content;animation:slide 24s linear infinite}.ticker span{padding-right:28px}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.stage{max-width:280px}}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.stage{max-width:320px;padding:16px}}
 </style>
 <div class="wrap hero">
 <div><h1 class="role">AI Video Creator &amp; AI Content Creator in Bangladesh</h1><div class="tagline">I make ideas <em>move with AI.</em></div>
